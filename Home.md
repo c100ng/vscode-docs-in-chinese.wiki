@@ -1,1 +1,1 @@
-Welcome to the vscode-docs-in-chinese wiki!
+这里是主页
